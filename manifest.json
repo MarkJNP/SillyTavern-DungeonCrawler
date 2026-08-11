@@ -1,0 +1,15 @@
+{
+    "display_name": "Dungeon Crawler",
+    "loading_order": 100,
+    "requires": [],
+    "optional": [],
+    "js": "index.js",
+    "css": "style.css",
+    "author": "Marce + Codex",
+    "version": "1.0.0",
+    "homePage": "",
+    "auto_update": false,
+    "hooks": {
+        "activate": "init"
+    }
+}

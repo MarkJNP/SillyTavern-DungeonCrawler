@@ -1,0 +1,39 @@
+<div id="dc-settings-template">
+    <div class="dc-form-grid">
+        <label>
+            <span>Theme</span>
+            <select id="dc-theme" class="text_pole">
+                <option value="dungeon">Dungeon</option>
+                <option value="cave">Cave</option>
+                <option value="forest_ruins">Forest Ruins</option>
+                <option value="haunted_manor">Haunted Manor</option>
+                <option value="scifi_derelict">Sci-Fi Derelict</option>
+            </select>
+        </label>
+        <label>
+            <span>Difficulty</span>
+            <select id="dc-difficulty" class="text_pole">
+                <option value="easy">Easy</option>
+                <option value="normal">Normal</option>
+                <option value="hard">Hard</option>
+                <option value="nightmare">Nightmare</option>
+            </select>
+        </label>
+        <label>
+            <span>Size</span>
+            <input id="dc-size" class="text_pole" type="number" min="4" max="8" step="1">
+        </label>
+        <label>
+            <span>Event chance</span>
+            <input id="dc-event-chance" class="text_pole" type="number" min="0" max="100" step="5">
+        </label>
+        <label class="dc-checkbox">
+            <input id="dc-auto-generate" type="checkbox">
+            <span>Auto generate after events</span>
+        </label>
+        <label class="dc-checkbox">
+            <input id="dc-visible-events" type="checkbox">
+            <span>Show event messages in chat</span>
+        </label>
+    </div>
+</div>
